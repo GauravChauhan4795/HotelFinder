@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { getHotelById } from "../api/hotelsApi.js";
 import Loader from "../components/Loader.jsx";
-import Lightbox from "../components/Lightbox.jsx";
+import Lightbox from "../components/LightBox.jsx";
 
 export default function HotelDetails() {
     const { id } = useParams();
